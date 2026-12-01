@@ -261,7 +261,7 @@ IQuest Research · Contributor
 </div>
 
 <div class="intern">
-  <div class="intern-head"><b>2025.05 – 2025.12</b><i>·</i><a href="https://www.4paradigm.com/">4Paradigm</a><i>·</i>Algorithm Intern<i>·</i>Beijing, China</div>
+  <div class="intern-head"><b>2025.04 – 2025.12</b><i>·</i><a href="https://www.4paradigm.com/">4Paradigm</a><i>·</i>Algorithm Intern<i>·</i>Beijing, China</div>
   <div class="intern-title">Vector Graphics Animation</div>
   <ul>
     <li>Conducted research on <b>multimodal large language models for vector graphics animation</b>.</li>
