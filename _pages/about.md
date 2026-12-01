@@ -244,10 +244,10 @@ IQuest Research · Contributor
 
 <div class="intern">
   <div class="intern-head"><b>2026.06 – 2026.09</b><i>·</i><a href="https://youtu-tip.com/#llm">Tencent YouTu Lab</a><i>·</i>Algorithm Intern, Qingyun Program, Foundation Model Team<i>·</i>Beijing, China</div>
-  <div class="intern-title">Text-to-SVG Evaluation &amp; Self-Evolving Data</div>
+  <div class="intern-title">Self-Evolving Data Flywheel &amp; Visual Code Data</div>
   <ul>
-    <li>Built <a href="https://github.com/Yukinonooo/SVGFaith"><b>SVGFaith</b></a>, a meta-evaluation benchmark and interpretable metric for Text-to-SVG faithfulness.</li>
-    <li>Built a <b>multi-agent system based on recursive self-improvement (RSI)</b> that drives a self-evolving data flywheel.</li>
+    <li>Proposed <b>RSI-SVG</b>, a <b>recursive self-improvement</b> data flywheel (Text → Plan → Image → Verified SVG) that turns hard-to-verify Text-to-SVG into verifiable Image-to-SVG reconstruction RL, steadily raising teacher fidelity and clean-data yield.</li>
+    <li>Built large-scale <b>visual code training data</b> (SVG / HTML / CAD) and a two-stage semantic quality filter (embedding pre-screen + <a href="https://github.com/Yukinonooo/SVGFaith"><b>SVGFaith</b></a>-Score).</li>
     <li>Contributed to the <a href="https://huggingface.co/papers/2611.40926"><b>Youtu-VL 2.0</b></a> native multimodal foundation model.</li>
   </ul>
 </div>
