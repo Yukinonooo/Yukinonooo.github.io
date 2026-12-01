@@ -12,6 +12,9 @@ main:
   - title: "Preprints"
     url: "/#-preprints"
 
+  - title: "Tech Reports"
+    url: "/#-technical-reports"
+
   - title: "Honors and Awards"
     url: "/#-honors--awards"
 

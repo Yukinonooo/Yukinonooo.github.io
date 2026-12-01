@@ -53,6 +53,7 @@ I am a master's student in Software Engineering at Beihang University, advised b
 
 
 # 🔥 News
+- *2026.11*: &nbsp;📚 Our technical report <a href='https://huggingface.co/papers/2611.40926'>Youtu-VL 2.0</a>, a native multimodal foundation model, is released.
 - *2026.11*: &nbsp;🏅 Awarded the **Shen Yuan Medal**, the highest honor for students at Beihang University (10 recipients).
 - *2026.11*: &nbsp;🚀 We released <a href='https://github.com/Yukinonooo/SVGFaith'>SVGFaith</a>, a meta-evaluation benchmark for Text-to-SVG faithfulness metrics.
 - *2026.06*: &nbsp;🎉🎉 Our paper <a href='https://yukinonooo.github.io/RenderInTheLoopProject/'>Render-in-the-Loop</a> has been accepted by ECCV 2026!
@@ -183,6 +184,38 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025
 </div>
 </div>
 
+# 📚 Technical Reports
+
+<div class='paper-box'>
+<div class='paper-box-image'><div><div class="badge badge-report">Tech Report</div><img src='images/techreports/youtu_vl2.png' loading="lazy" alt="Youtu-VL 2.0 architecture"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory](https://huggingface.co/papers/2611.40926)
+
+Tencent Youtu Lab · Contributor
+
+[![arXiv](https://img.shields.io/badge/arXiv-2611.40926-b31b1b.svg)](https://arxiv.org/abs/2611.40926)
+[![HF Paper](https://img.shields.io/badge/%F0%9F%A4%97%20Paper-Youtu--VL%202.0-fcd022.svg)](https://huggingface.co/papers/2611.40926)
+
+<b><u>TL;DR:</u></b> A **native multimodal MoE** foundation model (32B total, 4B active) where one modality label coordinates modality-aware experts, routing capacity, and memory, pre-trained on **15.2T tokens** with a 256K context window.
+</div>
+</div>
+
+<div class='paper-box'>
+<div class='paper-box-image'><div><div class="badge badge-report">Tech Report</div><img src='images/techreports/iquest_q1.png' loading="lazy" alt="IQuest-Q1"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/abs/2610.30949)
+
+IQuest Research · Contributor
+
+[![arXiv](https://img.shields.io/badge/arXiv-2610.30949-b31b1b.svg)](https://arxiv.org/abs/2610.30949)
+[![Homepage](https://img.shields.io/badge/%F0%9F%8F%A0%20Homepage-IQuest--Q1-orange.svg)](https://iquestlab.github.io/)
+
+<b><u>TL;DR:</u></b> An open-weight **agentic foundation model** for CLI systems: a 320B sparse MoE (15B active) that combines general and **coding agent** capabilities for medium- and long-horizon tasks.
+</div>
+</div>
+
 # 🎖 Honors & Awards
 - *2026.11*: **Shen Yuan Medal** (the highest honor for students at Beihang University, 10 recipients), 沈元奖章（北航学生最高荣誉，10人）.
 - *2026.11*: **Beijing Merit Student**, 北京市三好学生.
@@ -210,11 +243,12 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025
 </div>
 
 <div class="intern">
-  <div class="intern-head"><b>2026.06 – 2026.09</b><i>·</i><a href="https://youtu-tip.com/#llm">Tencent YouTu Lab</a><i>·</i>Algorithm Intern, Qingyun Program<i>·</i>Beijing, China</div>
+  <div class="intern-head"><b>2026.06 – 2026.09</b><i>·</i><a href="https://youtu-tip.com/#llm">Tencent YouTu Lab</a><i>·</i>Algorithm Intern, Qingyun Program, Foundation Model Team<i>·</i>Beijing, China</div>
   <div class="intern-title">Text-to-SVG Evaluation &amp; Self-Evolving Data</div>
   <ul>
     <li>Built <a href="https://github.com/Yukinonooo/SVGFaith"><b>SVGFaith</b></a>, a meta-evaluation benchmark and interpretable metric for Text-to-SVG faithfulness.</li>
     <li>Built a <b>multi-agent system based on recursive self-improvement (RSI)</b> that drives a self-evolving data flywheel.</li>
+    <li>Contributed to the <a href="https://huggingface.co/papers/2611.40926"><b>Youtu-VL 2.0</b></a> native multimodal foundation model.</li>
   </ul>
 </div>
 
@@ -222,7 +256,7 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025
   <div class="intern-head"><b>2026.01 – 2026.06</b><i>·</i><a href="https://www.ubiquant.com/website/ai">Ubiquant Investment</a><i>·</i>Algorithm Intern, <a href="https://iquestlab.github.io/">iQuest LLM Team</a><i>·</i>Beijing, China</div>
   <div class="intern-title">Code Agents</div>
   <ul>
-    <li>Worked on <b>code agent</b> training and post-training for the iQuest foundation large language models.</li>
+    <li>Worked on <b>code agent</b> training and post-training for the <a href="https://iquestlab.github.io/"><b>IQuest-Q1</b></a> agentic foundation model.</li>
   </ul>
 </div>
 
