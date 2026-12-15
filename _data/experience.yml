@@ -1,0 +1,40 @@
+- company: Xiaohongshu
+  zh: 小红书
+  team: dots
+  link: "https://studio.dots.ai/dots/dots3-zh.html"
+  begin: "2026.09"
+  role: Algorithm Intern · ACE Top Talent Program
+  role_zh: 算法实习生 · ACE 顶尖人才计划
+  en: I work on reinforcement learning for the dots foundation models. I helped build an evaluation arena for coding agents that edit video and design 3D interiors in Blender. I also create training environments and supervised fine-tuning data for these tasks.
+  description_zh: 我参与 dots 基础模型的强化学习后训练，主要负责构建智能体评测环境，让编程智能体尝试视频剪辑和 Blender 三维室内设计等真实任务，并为这类任务构建训练环境、合成监督微调数据。
+- company: Tencent YouTu Lab
+  zh: 腾讯优图实验室
+  team: Foundation Model Team
+  team_zh: 基础模型团队
+  link: "https://youtu-tip.com/#llm"
+  begin: "2026.06"
+  end: "2026.09"
+  role: Algorithm Intern · Qingyun Program
+  role_zh: 算法实习生 · 青云计划
+  en: 'I proposed RSI-SVG, a recursive self-improvement method for SVG generation, and contributed to <a href="#youtu-vl">Youtu-VL 2.0</a>.'
+  description_zh: '我提出了用于 SVG 生成的递归自改进方法 RSI-SVG，并参与了 <a href="#youtu-vl">Youtu-VL 2.0</a> 的研发。'
+- company: Ubiquant Investment
+  zh: 九坤投资
+  team: iQuest LLM Team
+  team_zh: iQuest 大模型团队
+  link: "https://www.ubiquant.com/website/ai"
+  begin: "2026.01"
+  end: "2026.06"
+  role: Algorithm Intern
+  role_zh: 算法实习生
+  en: 'I worked on training and post-training coding agents for <a href="#iquest">IQuest-Q1</a>.'
+  description_zh: '我参与了 <a href="#iquest">IQuest-Q1</a> 基础模型的编程智能体训练与后训练。'
+- company: 4Paradigm
+  zh: 第四范式
+  link: "https://www.4paradigm.com/"
+  begin: "2025.04"
+  end: "2025.12"
+  role: Algorithm Intern
+  role_zh: 算法实习生
+  en: I studied how large language models can generate animations for vector graphics.
+  description_zh: 我研究了如何用大语言模型生成矢量图形动画。

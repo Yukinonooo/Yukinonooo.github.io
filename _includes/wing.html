@@ -1,0 +1,88 @@
+<figure class="wing" aria-label="Editable SVG illustration">
+  <svg viewBox="0 0 520 368" class="bird" xmlns="http://www.w3.org/2000/svg" aria-labelledby="wing-title">
+    <title id="wing-title">A blue kingfisher with an editable Bézier curve on its wing</title>
+    <defs>
+      <linearGradient id="wing-blue" x1=".15" y1="1" x2=".85" y2="0">
+        <stop stop-color="#163dad"/><stop offset=".57" stop-color="#3068f8"/><stop offset="1" stop-color="#79b6ff"/>
+      </linearGradient>
+      <linearGradient id="belly" x1="0" y1="0" x2=".95" y2=".9">
+        <stop stop-color="#ffb93c"/><stop offset=".7" stop-color="#ff792a"/><stop offset="1" stop-color="#ff5830"/>
+      </linearGradient>
+      <linearGradient id="back-blue" x1="0" y1="0" x2="1" y2=".8">
+        <stop stop-color="#81d3fe"/><stop offset="1" stop-color="#2860e0"/>
+      </linearGradient>
+      <path id="wing-shape" d="M209 182 C247 70 331 68 408 33 Q401 70 359 105 Q385 95 405 76 Q393 113 343 139 Q371 132 388 120 Q359 164 310 174 Q329 174 354 167 Q322 201 278 205 Q293 211 311 207 Q267 238 221 208Z"/>
+      <clipPath id="wing-clip"><use href="#wing-shape"/></clipPath>
+    </defs>
+    <g class="plumage">
+      <!-- The far wing, tail, breast, and head remain fixed while the near wing changes. -->
+      <circle cx="166" cy="183" r="84" fill="#ffca65" opacity=".8"/>
+      <path fill="url(#back-blue)" d="M194 177Q170 153 137 65 Q179 86 206 130L198 92Q235 129 250 181Z"/>
+      <path fill="#376fe7" d="M137 65Q213 144 211 181L194 177Q162 140 137 65"/>
+      <path fill="#163eab" d="M177 153Q213 128 261 188L225 204Z"/>
+      <path fill="#142876" d="M287 193Q351 214 499 295Q436 293 326 250L445 321Q373 309 274 234Z"/>
+      <path fill="#386ff1" d="M284 193Q384 233 499 295Q380 266 283 218Z"/>
+      <path fill="#5fb5ff" d="M309 205Q378 224 460 246Q425 259 368 243L305 227Z"/>
+      <path fill="#1d3289" d="M116 172Q141 119 209 162C267 171 308 192 370 247Q293 269 228 246Q165 226 146 188Z"/>
+      <path fill="url(#belly)" d="M148 184C203 185 216 217 271 226Q319 244 360 247C296 281 208 257 167 213Z"/>
+      <path fill="#fff6df" d="M137 180L175 189Q209 202 246 239Q203 231 179 217Q142 194 137 180Z"/>
+      <path fill="#f99437" d="M143 181L195 194Q177 203 162 196Z"/>
+      <path fill="#1747c6" d="M114 169C140 122 190 146 215 160Q181 148 162 165Z"/>
+      <path fill="#61bdff" d="M117 164Q142 120 203 154Q155 139 133 167Z"/>
+      <path fill="#0d245c" d="M99 173L128 158Q145 148 164 163L197 178Q163 188 134 180Z"/>
+      <path fill="#fff" d="M160 174Q175 176 192 165L179 183Z"/>
+      <path fill="#112358" d="M23 162L125 164L141 181Z"/>
+      <path fill="#3f63ac" d="M23 162L125 164L110 170Z"/>
+      <circle fill="#fdfafa" cx="143" cy="165" r="8.5"/>
+      <circle fill="#0c1732" cx="143" cy="165" r="6.4"/>
+      <circle fill="white" cx="141" cy="162.8" r="2.3"/>
+      <path fill="#62b5ff" d="M208 166Q277 140 366 215L292 207Z"/>
+      <path fill="#2760da" d="M215 167L339 197L395 238L326 220Z"/>
+      <path fill="#5078df" d="M174 186Q216 161 236 168L229 212Q206 197 174 186Z"/>
+      <path fill="#152f99" d="M229 209Q263 223 317 214Q264 245 220 212Z"/>
+      <use href="#wing-shape" fill="url(#wing-blue)"/>
+      <g clip-path="url(#wing-clip)">
+        <path fill="#80cbff" d="M192 178Q306 26 433 38Q345 56 252 154Z"/>
+        <path fill="#528aff" d="M214 161Q282 131 415 10Q373 82 312 123Z"/>
+        <path fill="#163699" d="M275 154Q371 98 424 7L407 91Q347 134 275 154Z"/>
+        <path fill="#3468f5" d="M236 183Q332 144 430 53Q391 153 236 183Z"/>
+        <path fill="#112f97" d="M242 188Q346 148 419 78L389 146Q306 181 242 188Z"/>
+        <path fill="#2958dc" d="M233 186Q343 157 395 114L369 170Q299 198 233 186Z"/>
+        <path fill="#163596" d="M223 199Q297 197 385 156L315 215L212 222Z"/>
+        <path fill="#337cf9" d="M202 184Q263 126 332 97Q289 158 229 191Z"/>
+        <path fill="#66c7ff" d="M201 194Q247 152 294 140Q272 171 232 197Z"/>
+        <path fill="#285bde" d="M202 191Q269 178 310 156Q270 205 206 204Z"/>
+        <path fill="#2146bf" d="M193 179Q263 211 316 182Q259 227 214 210Z"/>
+      </g>
+      <path fill="#133591" d="M209 183Q217 203 274 214Q226 220 191 180Z"/>
+      <path fill="none" stroke="#a1e0ff" stroke-width="3" stroke-linecap="round" d="m202 174 6 2m7-11 7 2m-7 10 6 2m5-9 6 1"/>
+      <path fill="none" stroke="#538bfe" stroke-width="2" stroke-linecap="round" d="m109 247 42 13m-2 17 53 13m-3 14 39 9"/>
+    </g>
+    <g class="construction js-only">
+      <path id="tangents" d="M209 182L247 70M408 33L331 68" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 4"/>
+      <path id="bezier" d="M209 182C247 70 331 68 408 33" fill="none" stroke="currentColor" stroke-width="2.3"/>
+      <g stroke="currentColor" stroke-width="2" fill="var(--paper)">
+        <rect x="204.5" y="177.5" width="9" height="9"/>
+        <rect x="403.5" y="28.5" width="9" height="9"/>
+      </g>
+      <g class="handle" tabindex="0" role="button" aria-label="Wing handle 1" transform="translate(247 70)">
+        <circle r="22" fill="transparent"/><circle class="knob" r="7"/>
+      </g>
+      <g class="handle" tabindex="0" role="button" aria-label="Wing handle 2" transform="translate(331 68)">
+        <circle r="22" fill="transparent"/><circle class="knob" r="7"/>
+      </g>
+      <g class="hint">
+        <path d="M162 39 Q206 26 230 60L218 56M230 60L229 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <text x="156" y="43" text-anchor="end" class="en">Drag a point</text>
+        <text x="156" y="43" text-anchor="end" class="zh">拖动控制点</text>
+      </g>
+    </g>
+  </svg>
+  <figcaption class="js-only">
+    <button class="reset" type="button" hidden><svg aria-hidden="true"><use href="#reset"/></svg><span class="en">Reset</span><span class="zh">复位</span></button>
+    <button class="outline" type="button" aria-pressed="false">
+      <svg aria-hidden="true" viewBox="0 0 20 20"><path d="m2 6 8-4 8 4-8 4Zm0 4 8 4 8-4M2 14l8 4 8-4"/></svg>
+      <span class="en">Paths</span><span class="zh">路径</span>
+    </button>
+  </figcaption>
+</figure>

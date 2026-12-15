@@ -6,9 +6,11 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "liangguotao"
-description              : "Master student at BUAA."
-repository               : "Yukinonooo/liangguotao.github.io"
+title                    : "Guotao Liang · 梁国涛"
+url                      : "https://yukinonooo.github.io"
+baseurl                  : ""
+description              : "Guotao Liang is a master’s student at Beihang University studying large language models, SVG generation, vector animation and reinforcement learning."
+repository               : "Yukinonooo/Yukinonooo.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics

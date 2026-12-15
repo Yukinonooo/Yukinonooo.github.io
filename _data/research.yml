@@ -1,0 +1,95 @@
+types:
+  - {id: all, en: All, zh: 全部}
+  - {id: paper, en: Publications, zh: 会议论文}
+  - {id: preprint, en: Preprints, zh: 预印本}
+  - {id: report, en: Technical reports, zh: 技术报告}
+
+works:
+  - id: render-in-the-loop
+    type: paper
+    anchor: "-publications"
+    venue: ECCV 2026
+    title: "Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback"
+    authors: Guotao Liang, Zhangcheng Wang, Juncheng Hu, Haitao Zhou, Ziteng Xue, Jing Zhang, Dong Xu, Qian Yu†
+    en: The model renders an SVG as it writes the code. It learns from these intermediate images and checks the rendered result at inference time.
+    zh: 模型边写 SVG 边渲染，通过观察中间画面调整后续绘制，并在生成后检查结果。
+    image: images/covers/vsf.png
+    links:
+      - {name: Paper, zh: 论文, url: /files/Render_in_the_Loop_ECCV2026.pdf}
+      - {name: Project, zh: 项目, url: /RenderInTheLoopProject/}
+      - {name: arXiv, url: "https://arxiv.org/abs/2604.20730"}
+  - id: vanim
+    type: paper
+    venue: ICML 2026
+    title: "VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation"
+    authors: Guotao Liang, Zhangcheng Wang, Chuang Wang, Juncheng Hu, Haitao Zhou, Junhua Liu, Jing Zhang, Dong Xu, Qian Yu
+    en: VAnim follows a text prompt to animate an SVG. It keeps the original object tree and updates only the properties that change over time.
+    zh: VAnim 根据文本描述制作矢量动画，保留原始 SVG 的对象结构，只更新随时间变化的属性。
+    image: images/covers/vanim.png
+    videos: [2, 4, 17, 18]
+    links:
+      - {name: Paper, zh: 论文, url: /files/VAnim_ICML2026.pdf}
+      - {name: Project, zh: 项目, url: "https://yukinonooo.github.io/VAnimProject/"}
+  - id: groupsketch
+    type: paper
+    venue: ACM MM 2025
+    title: Multi-Object Sketch Animation with Grouping and Motion Trajectory Priors
+    authors: Guotao Liang, Juncheng Hu, Ximing Xing, Jing Zhang, Qian Yu
+    en: A user groups the strokes in a sketch and draws a rough trajectory for each object. GroupSketch refines how the objects move and interact.
+    zh: 用户把草图笔画分组，为每个物体画出大致轨迹。GroupSketch 在此基础上细化物体的运动与交互。
+    image: images/covers/groupsketch.png
+    links:
+      - {name: arXiv, url: "https://arxiv.org/abs/2508.15535"}
+      - {name: Project, zh: 项目, url: "https://hjc-owo.github.io/GroupSketchProject/"}
+      - {name: Code, zh: 代码, url: "https://github.com/Yukinonooo/GroupSketch"}
+  - id: llm4svg
+    type: paper
+    venue: CVPR 2025
+    title: Empowering LLMs to Understand and Generate Complex Vector Graphics
+    authors: Ximing Xing, Juncheng Hu, Guotao Liang, Jing Zhang, Dong Xu, Qian Yu
+    en: LLM4SVG introduces learnable tokens for SVG elements and a training dataset that helps language models read and generate complex vector graphics.
+    zh: LLM4SVG 为 SVG 元素设计可学习的语义标记，并构建训练数据，帮助语言模型理解和生成复杂矢量图形。
+    image: images/covers/llm4svg.png
+    links:
+      - {name: arXiv, url: "https://arxiv.org/abs/2412.11102"}
+      - {name: Project, zh: 项目, url: "https://ximinng.github.io/LLM4SVGProject/"}
+      - {name: Code, zh: 代码, url: "https://github.com/ximinng/LLM4SVG"}
+      - {name: Dataset, zh: 数据集, url: "https://huggingface.co/datasets/xingxm/SVGX-SFT-1M"}
+  - id: svgfaith
+    type: preprint
+    anchor: "-preprints"
+    venue: arXiv 2026
+    title: "SVGFaith: A Two-Layer Meta-Evaluation of Faithfulness Metrics for Text-to-SVG Generation"
+    authors: Guotao Liang, Haitao Zhou, Biao Liu, Huanxuan Liao, Lingfeng Qiao, Qian-Wen Zhang, Qian Yu, Di Yin, Xing Sun
+    en: When two SVGs look plausible, which one follows the prompt more closely? SVGFaith uses controlled edits and human comparisons to test existing metrics and introduces SVGFaith-Score.
+    zh: 两张图看起来都合理时，哪张更符合提示词？SVGFaith 用可控编辑和人工比较检验评价指标，并提出了可解释的 SVGFaith-Score。
+    image: images/svgfaith/teaser.png
+    links:
+      - {name: arXiv, url: "https://arxiv.org/abs/2611.06048"}
+      - {name: Demo, zh: 互动体验, url: "https://xvision-lab.com/#svgfaith"}
+      - {name: Code, zh: 代码, url: "https://github.com/Yukinonooo/SVGFaith"}
+      - {name: Benchmark, zh: 基准, url: "https://huggingface.co/datasets/Yukinonooo/SVGFaith"}
+      - {name: Decomposer, zh: 分解模型, url: "https://huggingface.co/Yukinonooo/SVGFaith-Decomposer"}
+  - id: youtu-vl
+    type: report
+    anchor: "-technical-reports"
+    venue: Technical report · 2026
+    title: "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory"
+    authors: Tencent Youtu Lab · Contributor
+    en: Youtu-VL 2.0 uses the modality of each input to coordinate expert selection, routing capacity and memory in a multimodal mixture-of-experts model.
+    zh: Youtu-VL 2.0 根据输入模态协调专家选择、路由容量与记忆机制，构建原生多模态混合专家模型。
+    image: images/techreports/youtu_vl2.png
+    links:
+      - {name: arXiv, url: "https://arxiv.org/abs/2611.40926"}
+      - {name: Hugging Face, url: "https://huggingface.co/papers/2611.40926"}
+  - id: iquest
+    type: report
+    venue: Technical report · 2026
+    title: "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems"
+    authors: IQuest Research · Contributor
+    en: IQuest-Q1 is an open-weight model for agents that use the command line to write code and carry out multi-step tasks.
+    zh: IQuest-Q1 是面向命令行智能体的开放权重模型，支持编写代码和完成多步骤任务。
+    image: images/techreports/iquest_q1.png
+    links:
+      - {name: arXiv, url: "https://arxiv.org/abs/2610.30949"}
+      - {name: Project, zh: 项目, url: "https://iquestlab.github.io/"}

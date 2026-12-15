@@ -1,0 +1,24 @@
+- date: "2026.12"
+  en: 'We launched <a href="https://xvision-lab.com/">XVision-Lab Studio</a> to turn text or images into editable SVGs. Try the <a href="https://xvision-lab.com/#svgfaith">SVGFaith demo</a> to see how your choices compare with the scores across eight pairs of SVGs.'
+  zh: '<a href="https://xvision-lab.com/">XVision-Lab Studio</a> 上线了！用文字或图片生成可编辑的 SVG，也可以在 <a href="https://xvision-lab.com/#svgfaith">SVGFaith 互动体验</a>里挑战 8 组对比题。'
+- date: "2026.11"
+  en: 'We released the technical report for <a href="#youtu-vl">Youtu-VL 2.0</a>, a native multimodal foundation model.'
+  zh: '我们发布了原生多模态基础模型 <a href="#youtu-vl">Youtu-VL 2.0</a> 的技术报告。'
+- date: "2026.11"
+  en: 'I received the <a href="#-honors--awards">Shen Yuan Medal</a>, Beihang University’s highest student honor.'
+  zh: '我获得了北京航空航天大学学生最高荣誉<a href="#-honors--awards">沈元奖章</a>。'
+- date: "2026.11"
+  en: 'We released <a href="#svgfaith">SVGFaith</a> to test how well evaluation metrics capture fidelity to text prompts.'
+  zh: '我们发布了 <a href="#svgfaith">SVGFaith</a>，用来检验评价指标能否判断 SVG 是否忠实于文本描述。'
+- date: "2026.06"
+  en: '<a href="#render-in-the-loop">Render-in-the-Loop</a> was accepted at ECCV 2026.'
+  zh: '<a href="#render-in-the-loop">Render-in-the-Loop</a> 被 ECCV 2026 接收。'
+- date: "2026.05"
+  en: '<a href="#vanim">VAnim</a> was accepted at ICML 2026.'
+  zh: '<a href="#vanim">VAnim</a> 被 ICML 2026 接收。'
+- date: "2025.07"
+  en: '<a href="#groupsketch">GroupSketch</a> was accepted at ACM MM 2025.'
+  zh: '<a href="#groupsketch">GroupSketch</a> 被 ACM MM 2025 接收。'
+- date: "2025.02"
+  en: '<a href="#llm4svg">LLM4SVG</a> was accepted at CVPR 2025.'
+  zh: '<a href="#llm4svg">LLM4SVG</a> 被 CVPR 2025 接收。'
