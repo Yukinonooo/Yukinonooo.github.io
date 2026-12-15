@@ -1,25 +1,6 @@
-# main links links
 main:
-  - title: "About Me"
-    url: "/#about-me"
-
-  - title: "News"
-    url: "/#-news"
-
-  - title: "Publications"
-    url: "/#-publications"
-
-  - title: "Preprints"
-    url: "/#-preprints"
-
-  - title: "Tech Reports"
-    url: "/#-technical-reports"
-
-  - title: "Honors and Awards"
-    url: "/#-honors--awards"
-
-  - title: "Educations"
-    url: "/#-educations"
-
-  - title: "Internships"
-    url: "/#-internships"
+  - {title: About, zh: 关于我, url: "#about-me"}
+  - {title: Research, zh: 研究, url: "#research"}
+  - {title: News, zh: 动态, url: "#-news"}
+  - {title: Experience, zh: 经历, url: "#-internships"}
+  - {title: Honors, zh: 荣誉, url: "#-honors--awards"}
