@@ -1,6 +1,7 @@
-- company: Xiaohongshu
-  zh: 小红书
-  team: dots
+- company: Dots Studio
+  zh: Dots Studio
+  team: rednote
+  team_zh: 小红书
   link: "https://studio.dots.ai/dots/dots3-zh.html"
   begin: "2026.09"
   role: Algorithm Intern · ACE Top Talent Program
