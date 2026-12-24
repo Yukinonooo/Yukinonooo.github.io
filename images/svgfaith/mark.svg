@@ -1,12 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="56" height="52" viewBox="0 0 60 56">
-    <defs>
-        <linearGradient id="fgCard" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#1E293B"/>
-            <stop offset="100%" stop-color="#0F172A"/>
-        </linearGradient>
-    </defs>
-    <rect x="2" y="2" width="56" height="52" rx="14" fill="url(#fgCard)" stroke="#0F172A" stroke-width="1.2"/>
-    <polyline points="19,19 10.5,28 19,37" fill="none" stroke="#94A3B8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <polyline points="41,19 49.5,28 41,37" fill="none" stroke="#94A3B8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <polyline points="23.5,29 28.2,34.2 37.5,22.2" fill="none" stroke="#2DD4BF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="19,19 10.5,28 19,37" fill="none" stroke="#2254C8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="41,19 49.5,28 41,37" fill="none" stroke="#2254C8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="23.5,29 28.2,34.2 37.5,22.2" fill="none" stroke="#0D9488" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
