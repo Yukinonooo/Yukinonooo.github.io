@@ -3,6 +3,7 @@ types:
   - {id: paper, en: Publications, zh: 会议论文}
   - {id: preprint, en: Preprints, zh: 预印本}
   - {id: report, en: Technical reports, zh: 技术报告}
+  - {id: project, en: Projects, zh: 研究项目}
 
 works:
   - id: render-in-the-loop
@@ -93,3 +94,28 @@ works:
     links:
       - {name: arXiv, url: "https://arxiv.org/abs/2610.30949"}
       - {name: Project, zh: 项目, url: "https://iquestlab.github.io/"}
+  - id: lifearena
+    type: project
+    venue: AI for Life · 2026
+    title: "LifeArena: A Human-Preference Evaluation Platform for AI Agents in Everyday Life"
+    authors: Dots Studio · Contributor
+    en: People compare two video edits or room designs without knowing which model produced each one. Their votes shape the rankings.
+    zh: 评审在不知道模型名称的情况下，对比同一任务的两份作品并投票。LifeArena 据此为各类任务分别排名。
+    image: images/covers/lifearena.jpg
+    links:
+      - {name: Website, zh: 官网, url: "https://lifearena.dots.ai/"}
+      - {name: Leaderboard, zh: 榜单, url: "https://lifearena.dots.ai/#leaderboard"}
+      - {name: GitHub, url: "https://github.com/Dots-Life/LifeArena"}
+  - id: lifeworld
+    type: project
+    venue: AI for Life · 2026
+    title: "LifeWorld: An Executable Simulated Living Environment for Personal Agents"
+    authors: Dots Studio · Contributor
+    en: The simulation keeps running while an agent waits. If a landlord replies the next day, the agent must check its inbox and review the revised lease.
+    zh: 智能体等待时，模拟世界仍在运转。房东隔天才回信，智能体需要主动查收邮件、核对新租约。
+    image: images/covers/lifeworld.png
+    links:
+      - {name: Website, zh: 官网, url: "https://dots-life.github.io/LifeWorld/"}
+      - {name: Tasks, zh: 任务示例, url: "https://dots-life.github.io/LifeWorld/tasks.html"}
+      - {name: Dataset, zh: 数据集, url: "https://huggingface.co/datasets/Dots-Life/LifeWorld"}
+      - {name: GitHub, url: "https://github.com/Dots-Life/LifeWorld"}

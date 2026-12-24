@@ -461,6 +461,13 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 36px; font-size: 14p
   dialog { padding: 16px; }
   dialog h3 { font-size: 16px; }
 }
+@media (max-width: 460px) {
+  html[lang="en"] .filters button { font-size: 12px; padding-inline: clamp(4px, 8vw - 26px, 9px); }
+}
+@media (max-width: 385px) {
+  html[lang="en"] .filters { max-width: 260px; }
+  html[lang="en"] .filters button { padding-inline: 9px; }
+}
 @media (max-width: 390px) {
   .filters button { font-size: 12px; padding: 7px 5px; }
   .identity { gap: 12px; }
