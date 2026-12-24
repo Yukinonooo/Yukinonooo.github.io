@@ -46,7 +46,7 @@ redirect_from:
     </span>
   </a>
   <a class="demo" href="https://xvision-lab.com/#svgfaith" target="_blank" rel="noopener">
-    <img src="{{ '/images/svgfaith/whale.png' | relative_url }}" width="76" height="76" alt="">
+    <img src="{{ '/images/svgfaith/crescent.png' | relative_url }}" width="76" height="76" alt="">
     <span class="demo-copy">
       <strong>SVGFaith-Score</strong>
       <span class="en">Which SVG follows the prompt more closely?</span>
