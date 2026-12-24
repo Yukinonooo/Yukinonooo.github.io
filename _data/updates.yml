@@ -1,4 +1,7 @@
 - date: "2026.12"
+  en: 'We released <a href="https://lifearena.dots.ai/">LifeArena</a> and <a href="https://dots-life.github.io/LifeWorld/">LifeWorld</a> to explore AI creativity and how agents follow through on long-term tasks in everyday life.'
+  zh: '我们发布了 <a href="https://lifearena.dots.ai/">LifeArena</a> 和 <a href="https://dots-life.github.io/LifeWorld/">LifeWorld</a>，探索 AI 在真实生活中的创造力与长程行动能力。'
+- date: "2026.12"
   en: 'We launched <a href="https://xvision-lab.com/">XVision-Lab Studio</a> to turn text or images into editable SVGs. Try the <a href="https://xvision-lab.com/#svgfaith">SVGFaith demo</a> to see how your choices compare with the scores across eight pairs of SVGs.'
   zh: '<a href="https://xvision-lab.com/">XVision-Lab Studio</a> 上线了！用文字或图片生成可编辑的 SVG，也可以在 <a href="https://xvision-lab.com/#svgfaith">SVGFaith 互动体验</a>里挑战 8 组对比题。'
 - date: "2026.11"

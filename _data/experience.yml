@@ -5,8 +5,8 @@
   begin: "2026.09"
   role: Algorithm Intern · ACE Top Talent Program
   role_zh: 算法实习生 · ACE 顶尖人才计划
-  en: I work on reinforcement learning for the dots foundation models. I helped build an evaluation arena for coding agents that edit video and design 3D interiors in Blender. I also create training environments and supervised fine-tuning data for these tasks.
-  description_zh: 我参与 dots 基础模型的强化学习后训练，主要负责构建智能体评测环境，让编程智能体尝试视频剪辑和 Blender 三维室内设计等真实任务，并为这类任务构建训练环境、合成监督微调数据。
+  en: 'I work on reinforcement learning for the dots foundation models and helped develop <a href="https://lifearena.dots.ai/">LifeArena</a> and <a href="https://dots-life.github.io/LifeWorld/">LifeWorld</a>.'
+  description_zh: '参与 dots 基础模型的强化学习后训练，以及 <a href="https://lifearena.dots.ai/">LifeArena</a> 和 <a href="https://dots-life.github.io/LifeWorld/">LifeWorld</a> 的研发。'
 - company: Tencent YouTu Lab
   zh: 腾讯优图实验室
   team: Foundation Model Team
